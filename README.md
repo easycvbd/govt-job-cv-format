@@ -1,48 +1,44 @@
-# 🏛️ Govt Job CV Format Bangladesh — Easy CV BD | সরকারি চাকরির সিভি ফরম্যাট
+# Government Job CV Format Bangladesh — সরকারি চাকরির সিভি ফরম্যাট
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+সরকারি চাকরির CV হতে হবে সহজ, নির্ভুল এবং সহজে যাচাইযোগ্য। মন্ত্রণালয়, অধিদপ্তর, BPSC কিংবা জেলা প্রশাসনের **sarkari chakri** আবেদনের জন্য এই গাইডে section অনুযায়ী format, sample CV এবং photo ও signature-এর সঠিক size দেওয়া হলো।
 
-**Government job CV format for Bangladesh** by Easy CV BD — clean format for BCS, ministry, directorate, bank-govt and other sarkari chakri applications.
+👉 **[Government job CV format গাইড ও sample দেখুন](https://easycvbd.com/govt-job-cv-format)** · [CV তৈরি করুন](https://easycvbd.com/resume)
 
-**Easy CV BD-এর বাংলাদেশের সরকারি চাকরির সিভি ফরম্যাট** — বিসিএস, মন্ত্রণালয়, অধিদপ্তর ও অন্যান্য সরকারি চাকরির আবেদনের জন্য পরিষ্কার ফরম্যাট।
+## এক নজরে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **দৈর্ঘ্য:** fresher হলে ১ পৃষ্ঠা, অভিজ্ঞ হলে সর্বোচ্চ ২ পৃষ্ঠা
+- **সাজানো:** যোগাযোগ → career objective → education → experience → skill → personal details → reference
+- **নির্ভুলতা:** নামের বানান, জন্মতারিখ, result ও ঠিকানা NID card ও certificate অনুযায়ী
+- **Photo ও signature:** সাম্প্রতিক রঙিন ছবি 300×300 px, স্বাক্ষর 300×80 px — বিজ্ঞপ্তির size অনুযায়ী
+- **ভাষা:** বাংলা বা English; বিজ্ঞপ্তিতে নির্দিষ্ট থাকলে সেটাই মানুন
 
-## 🔗 Links / লিংক
+## Section অনুযায়ী format
 
-| Item | Link |
-|---|---|
-| 👉 Live govt CV format / লাইভ সরকারি সিভি ফরম্যাট | https://easycvbd.com/govt-job-cv-format |
-| 📄 CV maker / সিভি মেকার | https://easycvbd.com/resume |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+1. **নাম ও যোগাযোগ** — NID অনুযায়ী পুরো নাম, সচল mobile, professional email, জেলা ও post code-সহ ঠিকানা
+2. **Career objective** — পদ ও অফিসের নাম উল্লেখ করে ২–৩ লাইনে
+3. **Education table** — degree, প্রতিষ্ঠান, board/university, পাসের সাল ও result; SSC ও HSC অবশ্যই রাখুন
+4. **Experience** — পদ, প্রতিষ্ঠান, সময়কাল ও দায়িত্ব; fresher হলে internship ও স্বেচ্ছাসেবী কাজও চলবে
+5. **Skill** — MS Word, Excel, email, internet, বাংলা ও English typing speed
+6. **Personal details ও reference** — পিতা-মাতার নাম, জন্মতারিখ, জাতীয়তা, স্থায়ী ঠিকানা ও দুজন reference
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## গুরুত্বপূর্ণ টিপস
 
-| English | বাংলা |
-|---|---|
-| Sarkari chakri CV structure | সরকারি চাকরির সিভি কাঠামো |
-| Personal, education & experience sections | ব্যক্তিগত, শিক্ষা ও অভিজ্ঞতা অংশ |
-| Photo & signature guidance | ছবি ও স্বাক্ষরের নির্দেশনা |
-| Print-ready clean layout | প্রিন্টের জন্য পরিষ্কার লেআউট |
+- Objective ও application letter-এ পদের নাম circular অনুযায়ী হুবহু লিখুন
+- সব জায়গায় একই বানান — CV, online form, NID ও certificate মিলিয়ে দেখুন
+- Quota শুধু বৈধ certificate থাকলেই দাবি করুন
+- Computer ও typing skill সৎভাবে লিখুন; অনেক পদে practical পরীক্ষা হয়
+- বয়স হিসাব করুন circular-এ উল্লেখিত তারিখ অনুযায়ী
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+Photo ও signature সঠিক size-এ তৈরি করুন: [Government Photo & Signature Resizer](https://easycvbd.com/tools/government-300x300-crop.php)
 
-1. 👉 Open the live format page. / লাইভ ফরম্যাট পেজ খুলুন।
-2. ✍️ Fill your information section by section. / অংশ অনুযায়ী তথ্য দিন।
-3. ✅ Check spelling, photo and signature, then download/print. / বানান, ছবি ও স্বাক্ষর দেখে ডাউনলোড/প্রিন্ট করুন।
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**বাংলা নাকি English-এ CV করব?**
+বিজ্ঞপ্তিতে নির্দিষ্ট না থাকলে যেকোনো একটিতে পরিষ্কারভাবে করুন।
 
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+**CV তৈরি করব কোথায়?**
+[CV Maker](https://easycvbd.com/resume) বা [Normal CV](https://easycvbd.com/normal_cv.php) দিয়ে সরকারি অফিসে প্রচলিত format-এ তৈরি করে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-`govt job cv format bangladesh` · `sarkari chakri cv` · `সরকারি চাকরির সিভি ফরম্যাট` · `সরকারি চাকরির সিভি` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| For BCS too? | বিসিএসেও চলবে কি? | ✅ Yes, as a clean CV base. / হ্যাঁ, পরিষ্কার সিভি ভিত্তি হিসেবে। |
-| Bangla or English? | বাংলা নাকি ইংরেজি? | ✅ Follow the job circular. / চাকরির বিজ্ঞপ্তি অনুসরণ করুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — government job CV format, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
