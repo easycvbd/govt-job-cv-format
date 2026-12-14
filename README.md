@@ -37,7 +37,7 @@ Photo ও signature সঠিক size-এ তৈরি করুন: [Government
 বিজ্ঞপ্তিতে নির্দিষ্ট না থাকলে যেকোনো একটিতে পরিষ্কারভাবে করুন।
 
 **CV তৈরি করব কোথায়?**
-[CV Maker](https://easycvbd.com/resume) বা [Normal CV](https://easycvbd.com/normal_cv.php) দিয়ে সরকারি অফিসে প্রচলিত format-এ তৈরি করে PDF download করুন।
+[CV Maker](https://easycvbd.com/resume) বা [Normal CV](https://easycvbd.com/normal_cv_bd.php) দিয়ে সরকারি অফিসে প্রচলিত format-এ তৈরি করে PDF download করুন।
 
 ---
 
